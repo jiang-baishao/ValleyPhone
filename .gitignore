@@ -1,0 +1,23 @@
+# Local builds, settings and development tools
+*.dll
+*.pdb
+*.zip
+*.bak
+*.tmp
+*.log
+config.json
+*.cmd
+.vs/
+.vscode/
+.idea/
+bin/
+obj/
+build/
+/.env*
+/备份/
+/预览/
+/使用说明.md
+/Test.ps1
+/tests/*
+!/tests/BankScenarios.cs
+!/tests/BankTest.ps1

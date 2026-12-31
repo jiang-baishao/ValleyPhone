@@ -1,0 +1,13 @@
+{
+  "Name": "鹈鹕镇随身机",
+  "Author": "Local",
+  "Version": "1.4.0",
+  "Description": "按 F5 使用手机，在标题页按 F2 分别设置手机、银行与钓鱼。",
+  "UniqueID": "Local.ValleyPhone",
+  "EntryDll": "ValleyPhone.dll",
+  "MinimumApiVersion": "4.5.2",
+  "Dependencies": [
+    { "UniqueID": "Local.PerfectFishing", "MinimumVersion": "1.2.0", "IsRequired": false }
+  ],
+  "UpdateKeys": []
+}
